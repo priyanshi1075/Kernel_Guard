@@ -44,7 +44,7 @@ In another terminal, run any command, or the harmless test:
 
 ## Week 1 result
 
-![execve tracer output](docs/week1snapshot)
+![execve tracer output](docs/week1snapshot.png)
 
 ## What I learned
 
